@@ -347,7 +347,7 @@ function ImmersiveChapter({ d, i }: { d: Domain; i: number }) {
           <div className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/35 to-ink/50" />
         </motion.div>
 
-        <div className="relative z-10 flex h-full flex-col px-6 pb-10 pt-24 md:px-12 md:pb-14 md:pt-28">
+        <div className="relative z-10 flex h-full flex-col px-6 pb-28 pt-24 md:px-12 md:pb-32 md:pt-28">
           <ChapterRail i={i} light />
 
           <div className="flex flex-1 items-center justify-center">
@@ -364,7 +364,7 @@ function ImmersiveChapter({ d, i }: { d: Domain; i: number }) {
               <p className="label text-ember">{d.brand}</p>
               <p className="mt-3 max-w-md text-lg leading-relaxed text-paper/80">{d.copy}</p>
             </div>
-            <ul className="space-y-2 md:col-span-4 md:col-start-7">
+            <ul className="space-y-2 md:col-span-4 md:col-start-6">
               {d.points.map((pt, k) => (
                 <li key={pt} className="flex items-baseline gap-4 text-paper/80">
                   <span className="font-serif text-sm italic text-ember">{pad(k)}</span>
@@ -372,7 +372,7 @@ function ImmersiveChapter({ d, i }: { d: Domain; i: number }) {
                 </li>
               ))}
             </ul>
-            <div className="flex flex-col items-start gap-4 md:col-span-3 md:items-end">
+            <div className="flex flex-col items-start gap-3 md:col-span-3 md:col-start-10 md:items-end">
               <Button href={d.href}>Discover</Button>
               <SampleChip light />
             </div>
