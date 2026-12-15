@@ -1,0 +1,84 @@
+@import 'tailwindcss';
+
+@font-face { font-family: 'Orpheus Pro'; src: url('/fonts/OrpheusPro.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Matter'; src: url('/fonts/MatterLight.woff2') format('woff2'); font-weight: 300; font-display: swap; }
+@font-face { font-family: 'Matter'; src: url('/fonts/MatterRegular.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+
+@theme {
+  --font-sans: 'Matter', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Orpheus Pro', Georgia, serif;
+  --color-ink: #141414;
+  --color-deep: #922a22;
+  /* Bloom red lifted for legibility on black */
+  --color-ember: #cf7266;
+  --color-sand: #e6d7c3;
+  --color-stone: #efe8d8;
+  --color-paper: #f8f5eb;
+  --color-mist: #6f675c;
+  --ease-bloom: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+  }
+  html::-webkit-scrollbar {
+    display: none;
+  }
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-weight: 300;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection {
+    background: var(--color-sand);
+    color: var(--color-ink);
+  }
+  @media (pointer: fine) {
+    body.has-cursor,
+    body.has-cursor a,
+    body.has-cursor button {
+      cursor: none;
+    }
+  }
+}
+
+@layer utilities {
+  .label {
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    font-weight: 400;
+  }
+  .link-line {
+    background: linear-gradient(currentColor, currentColor) no-repeat 100% 100% / 0 1px;
+    transition: background-size 0.6s var(--ease-bloom);
+  }
+  .link-line:hover {
+    background-position: 0 100%;
+    background-size: 100% 1px;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none !important;
+  }
+}
