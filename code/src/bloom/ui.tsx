@@ -168,14 +168,13 @@ export function Cursor() {
   const size = state.kind === 'view' ? 96 : state.kind === 'project' ? 120 : state.kind === 'cta' ? 44 : state.kind === 'menu' ? 64 : 10
   const filled = state.kind === 'view' || state.kind === 'project'
   return (
-    <motion.div className="pointer-events-none fixed left-0 top-0 z-[200] mix-blend-normal" style={{ x: sx, y: sy }}>
+    <motion.div className="pointer-events-none fixed left-0 top-0 z-[200]" style={{ x: sx, y: sy }}>
       <motion.div
         animate={{ width: size, height: size }}
         transition={{ type: 'spring', stiffness: 300, damping: 24 }}
         className={`-translate-x-1/2 -translate-y-1/2 flex items-center justify-center rounded-full text-center ${
-          filled ? 'bg-paper/90 text-ink backdrop-blur-sm' : state.kind === 'default' ? 'bg-ink' : 'border border-ink/60 bg-sand/10'
+          filled ? 'bg-paper/90 text-ink backdrop-blur-sm' : state.kind === 'default' ? 'bg-ink ring-[1.5px] ring-paper/80' : 'border border-ink/60 bg-sand/10'
         }`}
-        style={{ mixBlendMode: state.kind === 'default' || state.kind === 'cta' ? 'difference' : 'normal', filter: state.kind === 'default' ? 'invert(1)' : undefined }}
       >
         {filled && (
           <motion.span initial={{ opacity: 0, scale: 0.6 }} animate={{ opacity: 1, scale: 1 }} className="label px-3 leading-tight !tracking-[0.16em]">
