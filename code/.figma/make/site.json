@@ -1,0 +1,11 @@
+{
+  "title": "Bloom",
+  "description": "Experience a premium, interactive corporate website that showcases Bloom Holding's real estate developments, community living, and services through elegant design and immersive storytelling.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
