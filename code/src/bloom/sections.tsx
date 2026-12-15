@@ -80,7 +80,7 @@ export function Hero({ ready }: { ready: boolean }) {
               <motion.p initial={{ opacity: 0, y: 20 }} animate={ready ? { opacity: 1, y: 0 } : {}} transition={{ delay: 1.5, duration: 1, ease }} className="max-w-md text-lg leading-relaxed text-paper/85">
                 One connected, curated world — eight domains shaping how people live, learn, stay, shop, heal and thrive across the UAE.
               </motion.p>
-              <motion.div initial={{ opacity: 0, y: 20 }} animate={ready ? { opacity: 1, y: 0 } : {}} transition={{ delay: 1.65, duration: 1, ease }} className="flex items-center gap-8">
+              <motion.div initial={{ opacity: 0, y: 20 }} animate={ready ? { opacity: 1, y: 0 } : {}} transition={{ delay: 1.65, duration: 1, ease }} className="flex items-end gap-8">
                 <Button href="#what">Explore Bloom World</Button>
                 <div className="hidden flex-col items-center gap-3 md:flex">
                   <span className="label text-paper/60 [writing-mode:vertical-rl]">Scroll</span>
