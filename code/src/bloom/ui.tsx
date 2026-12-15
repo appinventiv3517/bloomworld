@@ -294,15 +294,19 @@ export function LineReveal({ lines, className = '', delay = 0, stagger = 0.1, on
 
 export function Counter({ to, suffix = '', className = '' }: { to: number; suffix?: string; className?: string }) {
   const ref = useRef<HTMLSpanElement>(null)
-  const inView = useInView(ref, { once: true, margin: '-15%' })
+  // Trim only top and bottom: a horizontal inset would skip numbers near the page edges
+  const inView = useInView(ref, { once: true, margin: '-15% 0px' })
+  const [value, setValue] = useState(0)
   useEffect(() => {
-    if (!inView || !ref.current) return
-    const c = animate(0, to, { duration: 2.2, ease, onUpdate: (v) => ref.current && (ref.current.textContent = (to >= 1900 && to <= 2100 ? String(Math.round(v)) : Math.round(v).toLocaleString()) + suffix) })
+    if (!inView) return
+    const c = animate(0, to, { duration: 2.2, ease, onUpdate: (v) => setValue(Math.round(v)) })
     return () => c.stop()
-  }, [inView, to, suffix])
+  }, [inView, to])
+  // Years (e.g. 2007) read better without a thousands separator
+  const text = to >= 1900 && to <= 2100 ? String(value) : value.toLocaleString()
   return (
     <span ref={ref} className={className}>
-      0{suffix}
+      {text + suffix}
     </span>
   )
 }
