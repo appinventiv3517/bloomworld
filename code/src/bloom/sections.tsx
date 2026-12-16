@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion, useAnimationFrame, useMotionValue, useMotionValueEvent, useScroll, useSpring, useTransform, useVelocity } from 'motion/react'
 import { Arrow, BouncyWord, Logo, Button, RollText, useVelocitySkew, Counter, LineReveal, Magnetic, SectionLabel, domains, ease, img, properties, services } from './ui'
 import heroImg from '../assets/world/hero.jpg'
+import introFamilyImg from '../assets/world/intro-family.jpg'
 import campusImg from '../assets/world/campus.jpg'
 import story2007Img from '../assets/world/story-2007.jpg'
 import story2016Img from '../assets/world/story-2016.jpg'
@@ -158,7 +159,7 @@ export function Intro() {
 
       <div className="relative mt-24 grid items-end gap-10 lg:grid-cols-12">
         <motion.div style={{ x: imgX, rotate: imgR }} className="relative aspect-[4/5] overflow-hidden rounded-[28px] bg-stone lg:col-span-4 lg:col-start-2" data-cursor="view">
-          <img src={img('1511895426328-dc8714191300', 900, 1100)} alt="Family enjoying time together at home" loading="lazy" className="size-full object-cover grayscale transition-all duration-1000 hover:scale-105 hover:grayscale-0" />
+          <img src={introFamilyImg} alt="Family walking along a waterfront promenade in a Bloom community" loading="lazy" className="size-full object-cover grayscale transition-all duration-1000 hover:scale-105 hover:grayscale-0" />
         </motion.div>
         <div className="lg:col-span-5 lg:col-start-7">
           <p className="max-w-md text-lg leading-relaxed text-ink/70">
