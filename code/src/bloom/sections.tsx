@@ -3,6 +3,9 @@ import { AnimatePresence, motion, useAnimationFrame, useMotionValue, useMotionVa
 import { Arrow, BouncyWord, Logo, Button, RollText, useVelocitySkew, Counter, LineReveal, Magnetic, SectionLabel, domains, ease, img, properties, services } from './ui'
 import heroImg from '../assets/world/hero.jpg'
 import campusImg from '../assets/world/campus.jpg'
+import story2007Img from '../assets/world/story-2007.jpg'
+import story2016Img from '../assets/world/story-2016.jpg'
+import story2024Img from '../assets/world/story-2024.jpg'
 
 /* ======================= HERO (pinned, contracts into content) ======================= */
 
@@ -319,13 +322,13 @@ export function Properties() {
 /* ======================= OUR STORY — horizontal timeline ======================= */
 
 const story = [
-  { year: '2007', title: 'Bloom is founded', copy: 'Bloom Holding is established in Abu Dhabi as a master developer with a vision for integrated community living.', image: img('1518684079-3c830dcef090', 1000, 1200) },
+  { year: '2007', title: 'Bloom is founded', copy: 'Bloom Holding is established in Abu Dhabi as a master developer with a vision for integrated community living.', image: story2007Img },
   { year: '2011', title: 'Brighton College Abu Dhabi', copy: 'Bloom Education opens Brighton College Abu Dhabi, bringing British independent schooling to the capital.', image: campusImg },
   { year: '2014', title: 'Bloom Gardens', copy: 'The first Bloom villa community is delivered, setting the standard for landscaped, family-centred living.', image: properties[2].image },
-  { year: '2016', title: 'Brighton College Dubai', copy: 'The Brighton College family grows to Dubai, extending Bloom’s education footprint.', image: img('1580582932707-520aed937b7b', 1000, 1200) },
+  { year: '2016', title: 'Brighton College Dubai', copy: 'The Brighton College family grows to Dubai, extending Bloom’s education footprint.', image: story2016Img },
   { year: '2018', title: 'Brighton College Al Ain', copy: 'A third campus opens in Al Ain, alongside continued growth across Bloom’s communities.', image: img('1541339907198-e08756dedf3f', 1000, 1200) },
   { year: '2022', title: 'Bloom Living', copy: 'Bloom launches Bloom Living in Zayed City — its largest integrated community to date.', image: properties[5].image },
-  { year: '2024', title: 'Into Dubai', copy: 'Bloom Towers in Jumeirah Village Circle marks Bloom Properties’ expansion into Dubai.', image: properties[0].image },
+  { year: '2024', title: 'Into Dubai', copy: 'Bloom Towers in Jumeirah Village Circle marks Bloom Properties’ expansion into Dubai.', image: story2024Img },
 ]
 
 export function Story() {

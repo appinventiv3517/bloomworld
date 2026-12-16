@@ -1,8 +1,16 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import logoSvg from '../assets/bloom-logo.svg?raw'
+import realEstateImg from '../assets/world/real-estate.jpg'
+import educationImg from '../assets/world/education.jpg'
+import hospitalityImg from '../assets/world/hospitality.jpg'
 import retailImg from '../assets/world/retail.jpg'
 import healthcareImg from '../assets/world/healthcare.jpg'
+import facilitiesImg from '../assets/world/facilities-management.jpg'
+import landscapingImg from '../assets/world/landscaping.jpg'
 import sustainabilityImg from '../assets/world/sustainability.jpg'
+import bloomTowersImg from '../assets/world/bloom-towers.jpg'
+import bloomGardensImg from '../assets/world/bloom-gardens.jpg'
+import sohoSquareImg from '../assets/world/soho-square.jpg'
 import { animate, motion, useInView, useMotionValue, useScroll, useSpring, useTransform, useVelocity } from 'motion/react'
 
 export const img = (id: string, w = 1600, h = 1100) =>
@@ -34,7 +42,7 @@ export const domains: Domain[] = [
     brand: 'Bloom Properties',
     copy: 'Integrated residential and mixed-use communities across Abu Dhabi and Dubai, designed around the way people truly live.',
     points: ['Villas, townhouses & residences', 'Master-planned, amenity-rich', 'Abu Dhabi and Dubai'],
-    image: img('1613490493576-7fde63acd811'),
+    image: realEstateImg,
     href: '#properties',
     stat: { v: 8, k: 'Signature communities' },
   },
@@ -45,7 +53,7 @@ export const domains: Domain[] = [
     brand: 'Bloom Education',
     copy: 'World-class British education through the Brighton College family, nurturing curious, confident young people.',
     points: ['Brighton College Abu Dhabi', 'Brighton College Dubai', 'Brighton College Al Ain'],
-    image: img('1580582932707-520aed937b7b'),
+    image: educationImg,
     href: '#',
     stat: { v: 3, k: 'Brighton College campuses' },
   },
@@ -56,7 +64,7 @@ export const domains: Domain[] = [
     brand: 'Bloom Hospitality',
     copy: 'Hotels, branded residences and leisure destinations that extend the Bloom standard of living to every guest.',
     points: ['Hotels & branded living', 'Leisure destinations', 'Signature dining'],
-    image: img('1566073771259-6a8506099945', 2000, 1300),
+    image: hospitalityImg,
     href: '#',
   },
   {
@@ -86,7 +94,7 @@ export const domains: Domain[] = [
     brand: 'Bloom Facilities Management',
     copy: 'Integrated facilities and community management that keeps every home, amenity and shared space performing beautifully.',
     points: ['Integrated facilities services', 'Community management', 'Round-the-clock resident care'],
-    image: img('1497366216548-37526070297c', 2000, 1300),
+    image: facilitiesImg,
     href: '#',
   },
   {
@@ -96,7 +104,7 @@ export const domains: Domain[] = [
     brand: 'Bloom Landscape',
     copy: 'Designing, building and maintaining the parks, gardens and public realm that give every Bloom community its sense of calm.',
     points: ['Parks & public realm', 'Design, build & maintain', 'Native, water-wise planting'],
-    image: img('1558904541-efa843a96f01'),
+    image: landscapingImg,
     href: '#',
   },
   {
@@ -112,13 +120,13 @@ export const domains: Domain[] = [
 ]
 
 export const properties = [
-  { name: 'Bloom Towers', loc: 'Jumeirah Village Circle', city: 'Dubai', type: 'Apartments', status: 'Completed', image: img('1545324418-cc1a3fa10c00', 1200, 1500) },
+  { name: 'Bloom Towers', loc: 'Jumeirah Village Circle', city: 'Dubai', type: 'Apartments', status: 'Completed', image: bloomTowersImg },
   { name: 'Bloom Marina', loc: 'Al Bateen, Marina', city: 'Abu Dhabi', type: 'Villas & Townhouses', status: 'Completed', image: img('1600596542815-ffad4c1539a9', 1200, 1500) },
-  { name: 'Bloom Gardens', loc: 'Al Salam Street', city: 'Abu Dhabi', type: 'Villas', status: 'Completed', image: img('1600585154340-be6161a56a0c', 1200, 1500) },
+  { name: 'Bloom Gardens', loc: 'Al Salam Street', city: 'Abu Dhabi', type: 'Villas', status: 'Completed', image: bloomGardensImg },
   { name: 'Bloom Central', loc: 'Al Tibbiya', city: 'Abu Dhabi', type: 'Mixed-use', status: 'Completed', image: img('1600607687939-ce8a6c25118c', 1200, 1500) },
   { name: 'Faya at Bloom Living', loc: 'Zayed City', city: 'Abu Dhabi', type: 'Villas & Townhouses', status: 'Under Construction', image: img('1600210492486-724fe5c67fb0', 1200, 1500) },
   { name: 'Bloom Living', loc: 'Zayed City', city: 'Abu Dhabi', type: 'Community', status: 'Selling', image: img('1512917774080-9991f1c4c750', 1200, 1500) },
-  { name: 'Soho Square', loc: 'Saadiyat Island', city: 'Abu Dhabi', type: 'Apartments', status: 'Completed', image: img('1502672260266-1c1ef2d93688', 1200, 1500) },
+  { name: 'Soho Square', loc: 'Saadiyat Island', city: 'Abu Dhabi', type: 'Apartments', status: 'Completed', image: sohoSquareImg },
   { name: 'Bloom Mangrove', loc: 'Eastern Mangrove Corniche', city: 'Abu Dhabi', type: 'Waterfront Residences', status: 'Upcoming', image: img('1560448204-e02f11c3d0e2', 1200, 1500) },
 ]
 
