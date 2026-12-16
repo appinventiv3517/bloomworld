@@ -82,7 +82,7 @@ export function Hero({ ready }: { ready: boolean }) {
             </h1>
             <div className="mt-[min(2.5rem,4vh)] flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
               <motion.p initial={{ opacity: 0, y: 20 }} animate={ready ? { opacity: 1, y: 0 } : {}} transition={{ delay: 1.5, duration: 1, ease }} className="max-w-md text-lg leading-relaxed text-paper/85">
-                One connected, curated world — eight domains shaping how people live, learn, stay, shop, heal and thrive across the UAE.
+                One connected, curated world — seven domains shaping how people live, learn, stay, shop, heal and thrive across the UAE.
               </motion.p>
               <motion.div initial={{ opacity: 0, y: 20 }} animate={ready ? { opacity: 1, y: 0 } : {}} transition={{ delay: 1.65, duration: 1, ease }} className="flex items-end gap-8">
                 <Button href="#what">Explore Bloom World</Button>
@@ -168,7 +168,7 @@ export function Intro() {
           <div className="mt-12 grid grid-cols-2 gap-8 border-t border-ink/10 pt-8">
             <div>
               <p className="font-serif text-6xl font-light">
-                <Counter to={8} />
+                <Counter to={7} />
               </p>
               <p className="label mt-2 text-mist">Connected domains</p>
             </div>

@@ -7,7 +7,6 @@ import retailImg from '../assets/world/retail.jpg'
 import healthcareImg from '../assets/world/healthcare.jpg'
 import facilitiesImg from '../assets/world/facilities-management.jpg'
 import landscapingImg from '../assets/world/landscaping.jpg'
-import sustainabilityImg from '../assets/world/sustainability.jpg'
 import bloomTowersImg from '../assets/world/bloom-towers.jpg'
 import bloomGardensImg from '../assets/world/bloom-gardens.jpg'
 import sohoSquareImg from '../assets/world/soho-square.jpg'
@@ -33,7 +32,7 @@ export type Domain = {
   stat?: { v: number; k: string }
 }
 
-/** The eight domains of Bloom World — copy is sample text pending final Bloom copy */
+/** The seven domains of Bloom World — copy is sample text pending final Bloom copy */
 export const domains: Domain[] = [
   {
     slug: 'real-estate',
@@ -105,16 +104,6 @@ export const domains: Domain[] = [
     copy: 'Designing, building and maintaining the parks, gardens and public realm that give every Bloom community its sense of calm.',
     points: ['Parks & public realm', 'Design, build & maintain', 'Native, water-wise planting'],
     image: landscapingImg,
-    href: '#',
-  },
-  {
-    slug: 'sustainability',
-    name: 'Sustainability and Community Services',
-    verb: 'Belong',
-    brand: 'Bloom Landscape',
-    copy: 'A longer description, the length Marketing might reasonably enter: services that look after the parks, streets and shared spaces of every community, every day of the year.',
-    points: ['Streets & shared spaces', 'Resource & recycling programmes', 'Community events & outreach'],
-    image: sustainabilityImg,
     href: '#',
   },
 ]

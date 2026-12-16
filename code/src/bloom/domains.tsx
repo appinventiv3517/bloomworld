@@ -27,9 +27,8 @@ const span = [
   'lg:col-span-3',
   'lg:col-span-3',
   'lg:col-span-3',
-  'lg:col-span-4',
-  'lg:col-span-4',
-  'md:col-span-2 lg:col-span-4',
+  'lg:col-span-6',
+  'lg:col-span-6',
 ]
 
 export function DomainIndex() {
@@ -114,7 +113,7 @@ export function DomainIndex() {
 
       <div className="mt-8 flex flex-wrap items-center justify-between gap-4">
         <SampleChip light />
-        <p className="label text-paper/45">Eight domains · one standard of living</p>
+        <p className="label text-paper/45">Seven domains · one standard of living</p>
       </div>
     </section>
   )
@@ -195,7 +194,7 @@ function DomainCard({ d, i, big, className, active, dim, onHover }: { d: Domain;
 
 /** Rotating seal: spins slowly, speeds up and grows when hovered */
 function WorldBadge() {
-  const text = 'Eight domains · One connected world · '
+  const text = 'Seven domains · One connected world · '
   return (
     <motion.a
       href="#domain-real-estate"
@@ -392,7 +391,6 @@ const layout: { kind: 'split' | 'immersive'; tone?: 'paper' | 'stone'; reverse?:
   { kind: 'split', tone: 'paper', reverse: true }, // Healthcare
   { kind: 'immersive' }, // Facilities Management
   { kind: 'split', tone: 'stone', reverse: false }, // Landscaping
-  { kind: 'immersive' }, // Sustainability and Community Services
 ]
 
 export function DomainChapter({ i }: { i: number }) {
